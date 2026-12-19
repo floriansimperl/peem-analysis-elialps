@@ -1,0 +1,10 @@
+#General
+.DS_Store
+
+#Specific
+/src/peem/__pycache__/
+
+#Data
+/data/20240308_RABBITT_XUV-IR_60-2eV_nxs/
+
+

@@ -1,0 +1,18 @@
+[project]
+name = "peem-analysis-elialps"
+version = "0.1.0"
+requires-python = ">=3.12.13"
+dependencies = [
+    "h5py",
+    "ipykernel",
+    "ipympl",
+    "ipywidgets>=8",
+    "matplotlib",
+    "numpy",
+    "opencv-python-headless",
+    "pandas",
+    "pywebview>=6.2.1",
+    "scipy",
+    "tifffile",
+    "voila>=0.5.13",
+]
