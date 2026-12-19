@@ -1,11 +1,33 @@
-# PEEM Data Converter
-This repository contains all the necessary scripts and some example data to convert measured data from the NanoESCA endstation at the ELI-ALPS beamline in Szeged, Hungary into standardised and machine-readable data following FAIR - findable, accessible, interoperable, reuseable - principles. The data structure follows the NeXus standard defined by the FAIRmat consortium for a variety of microscopy and spectroscopy applications (https://fairmat-nfdi.github.io/nexus_definitions/). 
+# PEEM Analysis (NanoESCA, ELI-ALPS)
+This repository contains scripts, analysis code and example data for measurements from the NanoESCA endstation at the ELI-ALPS beamline in Szeged, Hungary. It covers two things:
 
-This repository is part of the published research paper https://doi.org/10.1016/j.carbon.2026.122301 and the corresponding data stored at https://doi.org/10.48436/v573m-dsx73.   
+1. **Data conversion.** The measured data are converted into standardised and machine-readable files following FAIR (findable, accessible, interoperable, reusable) principles. The data structure follows the NeXus standard defined by the FAIRmat consortium for a variety of microscopy and spectroscopy applications (https://fairmat-nfdi.github.io/nexus_definitions/).
+2. **Analysis with a graphical interface.** An ipywidgets application to explore and analyse the converted stacks: static energy-dependent measurements in momentum space and real space, time-resolved RABBITT measurements in momentum space, and the comparison with calculations.
+
+This repository is part of the published research paper https://doi.org/10.1016/j.carbon.2026.122301 and the corresponding data stored at https://doi.org/10.48436/v573m-dsx73.
+
+## Repository layout
+| Path | Content |
+| --- | --- |
+| `data/` | Converted example stacks (`.nxs`), see [data/README.md](data/README.md) |
+| `src/` | Application launchers and the original analysis notebooks, see [src/README.md](src/README.md) |
+| `src/peem/` | The Python package behind the GUI, see [src/peem/README.md](src/peem/README.md) |
+| `2025_ELI_ALPS_List.csv` | Measurement list: positions of the high-symmetry points, kernel size, start values for fits, error correction factors |
+| `results/` | Output of the GUI (TIFF, CSV, npy, figures). Created on first use |
+| `pyproject.toml`, `uv.lock` | Python version and dependencies |
+
+## Quick start
+After the installation below, start the GUI from the `src` folder in one of two ways:
+
+```console
+ >cd src
+ >uv run run_peem_app.py
+```
+opens a stand-alone window, or open `src/peem_app.ipynb` in Jupyter or VS Code (select the kernel of this project's `.venv`) and run the single cell. The GUI is described in [src/README.md](src/README.md).
 
 ## Install
 ```console
- >curl -LsSf https://astral.sh/uv/install.sh | sh.
+ >curl -LsSf https://astral.sh/uv/install.sh | sh
  ```
 ```console
  >brew install uv
@@ -54,4 +76,4 @@ Just as a note here: We use Python 3.12.13.
 Florian Simperl
 
 ## License
-See License folder
+See the [LICENSE](LICENSE) file in the main directory. Note that the header cells of the original notebooks in `src/` state the MIT license; please make sure the two statements agree before publishing.
