@@ -76,4 +76,4 @@ Just as a note here: We use Python 3.12.13.
 Florian Simperl
 
 ## License
-See the [LICENSE](LICENSE) file in the main directory. Note that the header cells of the original notebooks in `src/` state the MIT license; please make sure the two statements agree before publishing.
+See the [LICENSE](LICENSE) file in the main directory.
